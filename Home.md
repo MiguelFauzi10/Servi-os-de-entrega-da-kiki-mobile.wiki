@@ -1,7 +1,7 @@
 # Wiki do Projeto - Serviços de Entrega da Kiki
 ---
 
-## Página 1 - Dados do Filme
+## Dados do Filme
 
 * **Título:** Serviços de entrega da kiki 
 * **Sinopse Oficial (IMDb):** Uma jovem bruxa chamada Kiki, ao completar 13 anos, deve passar um ano morando sozinha em uma nova cidade de acordo com a tradição de sua família para se tornar uma bruxa plena. Acompanhada por seu gato falante Jiji, ela se estabelece em uma cidade litorânea e abre um serviço de entregas voando em sua vassoura.
