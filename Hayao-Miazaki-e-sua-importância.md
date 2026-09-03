@@ -14,6 +14,9 @@ Seu trabalho é conhecido pela combinação de fantasia, personagens complexos, 
 Um dos maiores sucessos de sua carreira foi A Viagem de Chihiro (2001), que ganhou o Oscar de Melhor Filme de Animação em 2003. Miyazaki também recebeu reconhecimento internacional por sua contribuição à animação, incluindo um Oscar Honorário em 2014 e, posteriormente, outro Oscar de Melhor Filme de Animação por O Menino e a Garça, lançado em 2023.
 
 
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/0f7d8d09-f32e-4066-95d3-1ba83167ea55" />
+
+
 # Visão do diretor sobre a obra  
 
 Para Hayao Miyazaki, O Serviço de Entregas da Kiki não deveria ser apenas uma história sobre magia ou sobre uma jovem aprendendo a ser uma bruxa. O diretor utilizou a fantasia para representar experiências bastante reais da adolescência, principalmente a busca por independência, autoconfiança e identidade.
@@ -24,6 +27,8 @@ Outro ponto importante é a relação entre talento e confiança. Kiki possui a 
 
 Assim, a visão de Miyazaki é de que crescer envolve descobrir quem você é, reconhecer suas próprias capacidades e aprender a lidar com momentos em que elas parecem desaparecer. A magia funciona como uma metáfora para o talento e para a criatividade, enquanto a perda dos poderes representa um período de dúvida e transformação.
 
+<img width="1662" height="768" alt="image" src="https://github.com/user-attachments/assets/ef1fb522-f28f-403f-b964-ff2f42c3f2ff" />
+
 
 # Obra original 
 
@@ -33,6 +38,9 @@ Na obra original, Kiki também é uma jovem bruxa que deixa sua família aos 13 
 
 Entretanto, o livro possui uma estrutura bem diferente do filme. Em vez de apresentar uma única grande história com um conflito crescente, o primeiro livro é formado por diversos episódios menores, nos quais Kiki conhece pessoas diferentes e realiza entregas para elas. Os acontecimentos são mais cotidianos e o foco está nas experiências de Kiki e nas relações que ela constrói com os habitantes da cidade.
 
+<img width="365" height="547" alt="image" src="https://github.com/user-attachments/assets/8626fa15-da5d-402f-b493-846406ccde02" />
+
+
 
 # Curiosidades 
 
@@ -40,12 +48,17 @@ Essa diferença entre as duas obras chegou a gerar um problema durante a produç
 
 Depois, Miyazaki e o produtor Toshio Suzuki foram até a casa de Kadono e a convidaram para visitar o estúdio. Após conhecer melhor o projeto, ela permitiu que a produção continuasse.
 
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/54c4e616-7644-4a5a-a089-ac3329d9707a" />
+
 
 # Estilo Miazaki 
 
 Uma característica marcante de Miyazaki é sua capacidade de utilizar fantasia para representar problemas e sentimentos humanos reais. Em O Serviço de Entregas da Kiki, por exemplo, a magia e a capacidade de voar servem como elementos fantásticos, mas a história aborda questões bastante humanas, como independência, insegurança, amadurecimento e descoberta da própria identidade.
 
 Por isso, Miyazaki não costuma criar mundos fantásticos apenas para apresentar aventuras. A fantasia geralmente possui uma função narrativa e serve para expressar sentimentos, conflitos e mudanças vividas pelos personagens. Isso ajuda a explicar por que seus filmes conseguem alcançar tanto o público infantil quanto o adulto.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d49c6237-d0a5-40c9-a127-ee22a9763222" />
+
 
 # Ideologia do diretor 
 
@@ -60,4 +73,6 @@ A infância e o amadurecimento também ocupam um papel importante. Miyazaki apre
 Além disso, Miyazaki valoriza muito o trabalho cotidiano e a independência. Seus protagonistas não precisam necessariamente salvar o mundo para que suas histórias tenham importância. Trabalhar, cozinhar, cuidar de alguém, viajar ou simplesmente aprender a viver em uma nova comunidade podem ser acontecimentos significativos.
 
 No caso de O Serviço de Entregas da Kiki, essa visão aparece principalmente através da independência e do amadurecimento. Kiki não precisa derrotar um grande vilão para provar seu valor. Ela precisa aprender a viver sozinha, trabalhar, fazer amizades e enfrentar momentos em que perde a confiança em suas próprias capacidades.
+
+<img width="403" height="400" alt="image" src="https://github.com/user-attachments/assets/8b5125a2-0646-4420-ba67-05f15acd9a86" />
 
