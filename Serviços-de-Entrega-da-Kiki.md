@@ -18,3 +18,29 @@ A obra vai além de uma simples narrativa fantástica, explorando com muita sens
 * **Gêneros:** Animação, Aventura, Família, Fantasia
 * **Trilha Sonora:** Joe Hisaishi
 * **Duração:** 103 minutos
+
+
+# Tema principal
+
+Mais do que uma história sobre uma jovem bruxa, O Serviço de Entregas da Kiki aborda temas como crescimento, independência, amadurecimento e autoconfiança. Ao deixar sua família e começar a viver sozinha em uma cidade desconhecida, Kiki precisa aprender a lidar com as responsabilidades da vida adulta e encontrar seu próprio espaço no mundo.
+
+Durante sua jornada, ela percebe que amadurecer não significa apenas desenvolver suas habilidades, mas também enfrentar inseguranças, fracassos, momentos de solidão e mudanças pessoais. A dificuldade de Kiki em voar representa justamente essa perda momentânea de confiança em si mesma. Ao superar esses obstáculos, ela passa a compreender melhor seus próprios limites e capacidades.
+
+Dessa forma, o filme mostra o amadurecimento de Kiki de maneira gradual, apresentando tanto suas conquistas quanto suas dificuldades. Sua experiência na nova cidade faz com que ela desenvolva maior independência e confiança, mostrando que crescer também envolve aprender com os próprios erros e encontrar motivação para continuar mesmo quando as coisas não acontecem como esperado.
+
+<img width="369" height="542" alt="image" src="https://github.com/user-attachments/assets/48e5b660-c383-45b3-918d-45a3f4859b47" />
+
+# Avaliação do filme
+
+O Serviço de Entregas da Kiki foi recebido de forma bastante positiva pela crítica e pelo público. O filme é frequentemente elogiado por sua animação, construção do mundo, personagens e abordagem sensível do amadurecimento. No Rotten Tomatoes, o longa possui 98% de aprovação da crítica, enquanto no Metacritic apresenta 85/100, classificado como “aclamação universal”. No IMDb, possui atualmente 7,8/10, com mais de 190 mil avaliações de usuários.
+
+Um dos principais pontos elogiados é justamente o fato de o filme não depender de uma grande quantidade de ação para manter o interesse. A narrativa possui um ritmo mais tranquilo e dá bastante espaço para Kiki simplesmente viver, trabalhar, conhecer pessoas e se adaptar à nova cidade. Críticos destacam que essa abordagem permite que o público acompanhe de maneira mais natural o processo de independência e amadurecimento da personagem.
+
+Por outro lado, o ritmo mais lento e a ausência de um conflito constante podem ser vistos como uma característica negativa para espectadores acostumados a animações mais aceleradas. Algumas avaliações apontam justamente que a história é relativamente simples e episódica. Entretanto, essa simplicidade também é considerada parte do charme do filme, já que o foco está mais nos personagens e em suas experiências do que em uma trama complexa.
+
+De maneira geral, o filme se destaca por transformar uma história aparentemente simples sobre uma jovem bruxa em uma narrativa sobre independência, amizade, insegurança e descoberta pessoal. Sua recepção positiva ao longo das décadas demonstra que esses temas continuam sendo relevantes para diferentes gerações.
+
+
+
+
+
