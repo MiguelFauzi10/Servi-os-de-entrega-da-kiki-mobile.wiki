@@ -1,15 +1,15 @@
-# Wiki do Projeto Mobile - Serviços de Entrega da Kiki
----
+# Wiki — App Serviços de Entrega da Kiki
 
-## Dados do Filme
+Bem-vindo à Wiki do projeto do aplicativo sobre o filme **Serviços de Entrega da Kiki** (Studio Ghibli, 1989), desenvolvido em Flutter para a disciplina de Mobile.
 
-* **Título:** Serviços de entrega da kiki 
-* **Sinopse Oficial (IMDb):** Uma jovem bruxa chamada Kiki, ao completar 13 anos, deve passar um ano morando sozinha em uma nova cidade de acordo com a tradição de sua família para se tornar uma bruxa plena. Acompanhada por seu gato falante Jiji, ela se estabelece em uma cidade litorânea e abre um serviço de entregas voando em sua vassoura.
-* **Ficha Técnica:**
-  * **Data de Lançamento:** 29 de julho de 1989 (Japão)
-  * **Diretor:** Hayao Miyazaki
-  * **Roteiristas:** Hayao Miyazaki (Roteiro), Eiko Kadono (Romance Original)
-  * **Gênero:** Animação, Aventura, Família, Fantasia
-* **Fonte de Dados:** [IMDb - tt0097814](https://www.imdb.com/pt/title/tt0097814/)
+O aplicativo apresenta o enredo, dados técnicos, visão da direção e avaliações dos espectadores, com todo o conteúdo carregado dinamicamente a partir de arquivos JSON.
 
----
+## Páginas
+
+* **01-Serviços de Entrega da Kiki (o filme)** — ficha técnica completa, sinopse, visão do diretor e avaliações.
+* **02-Protótipo** — descrição de cada tela do app, com os widgets, classes e imagens dos protótipos.
+
+## Alunos
+
+* **Lorena Mansi**
+* **Miguel Fauzi Carvalho Santos**
